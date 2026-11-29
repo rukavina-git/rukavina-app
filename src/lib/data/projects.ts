@@ -1,8 +1,8 @@
-// Launch projects for the Work section, in page order. Copy lives in messages under
+// Work section projects (decision 0011), in page order. Copy lives in messages under
 // `Work.projects.<id>`. NDA projects get illustrations only, never screenshots.
-export type ProjectId = 'government-platform' | 'payments-app' | 'gym-tracker' | 'adria-va'
+export type ProjectId = 'government-platform' | 'payments-app' | 'gym-tracker' | 'ward'
 
-export type ProjectLink = { label: 'play' | 'github' | 'site'; href: string }
+export type ProjectLink = { label: 'play' | 'github' | 'site' | 'npm'; href: string }
 
 export type Project = {
   id: ProjectId
@@ -35,8 +35,12 @@ export const projects: readonly Project[] = [
     ],
   },
   {
-    id: 'adria-va',
-    picture: { src: '/projects/adria-va.png', ...landscape },
-    links: [{ label: 'site', href: 'https://adriava.rukavina.app' }],
+    id: 'ward',
+    picture: { src: '/projects/ward.png', ...landscape },
+    links: [
+      { label: 'site', href: 'https://ward.rukavina.app' },
+      { label: 'github', href: 'https://github.com/rukavina-git/Ward' },
+      { label: 'npm', href: 'https://www.npmjs.com/package/@rukavina-git/ward' },
+    ],
   },
 ]
