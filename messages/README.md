@@ -12,3 +12,4 @@ adding hr strings so it can be switched back on.
 - `Contact.*`
 - `Meta.*`, `NotFound.*`, `Privacy.*`, `Footer.privacy`
 - `Consent.*`
+- `Work.myPart`, `Work.links.npm`, `Work.projects.ward.*`

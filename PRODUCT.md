@@ -113,17 +113,27 @@ Confirmed by Karlo on 2026-11-19 unless noted.
   NFC, with retries, failure handling, testing and debugging. He did NOT write the card applets/APDU
   programming and did NOT work on the blockchain part: never claim either. Never mention the tender,
   the client or that it was a demo. Problem, scale and tech only.
+- Ward (public, [ward.rukavina.app](https://ward.rukavina.app), [repo](https://github.com/rukavina-git/Ward),
+  [npm](https://www.npmjs.com/package/@rukavina-git/ward),
+  confirmed 2026-11-29): Karlo's own tool, done and usable (version 0.17.0; "1.0" on its site means the
+  first release goal), more features planned. A free, MIT, local Claude Code plugin (MCP server, skills,
+  plain-code analyzers; TypeScript on Node.js) that checks an Android app against OWASP MASVS before
+  release. Its edge is evidence, not more findings: every control in scope gets a verdict (finding with
+  file:line, nothing found, needs a person or a running app), never "PASS", no score. Browser triage with
+  decisions saved in the repo; a public eval of Claude Code with and without Ward. Never call it "in
+  progress" and never present it as AI integration. No eval numbers on rukavina.app.
 - Confirmed facts: Master's in Computer Science (show it plainly, e.g. in the About facts beside the
   photo), based in Split, Croatia, languages Croatian (native) and English (fluent, spoken and written). Never state a project count ("10+
   projects" says nothing); the projects speak for themselves.
 - Contact links (confirmed 2026-11-20): email ivankarlo@rukavina.app,
   [LinkedIn](https://www.linkedin.com/in/rukavina/), [GitHub](https://github.com/rukavina-git).
   Kept in `src/lib/site.ts`.
-- Launch set (decided 2026-11-20): five projects: Gym Tracker, Adria VA, Government platform (NDA),
-  Payments app (NDA), AI project (work in progress). Adria VA will be redesigned; Gym Tracker gets new
-  screenshots after release (December). NDA projects never get photos, only illustrations.
-- AI project: not started. Until one exists the site may show a clearly marked "work in progress" slot,
-  with no invented details.
+- Work set (decision 0011, 2026-11-29): Government platform (NDA), Payments app (NDA), Gym Tracker,
+  Ward, in that order (Ward last: Karlo knows it least deeply). Adria VA moves to the for-businesses page,
+  redesigned in early December. Replaces the 2026-11-20 launch set and its "AI project" slot.
+  Gym Tracker gets new screenshots after release (December). NDA projects never get photos, only
+  illustrations.
+- AI project: not started. No "work in progress" slot on the site (0011); add one only once it exists.
 - Absent, never to be fabricated: testimonials, client logos, prices, metrics beyond those listed.
 
 ## Product Principles

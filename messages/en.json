@@ -52,14 +52,15 @@
   },
   "Work": {
     "title": "Work",
-    "myPart": "My part",
+    "myPart": "What I did",
     "tags": {
       "nda": "NDA"
     },
     "links": {
       "play": "Google Play",
       "github": "Code on GitHub",
-      "site": "Visit site"
+      "site": "Visit site",
+      "npm": "npm package"
     },
     "projects": {
       "government-platform": {
@@ -93,6 +94,14 @@
         "partShort": "Worked out with the owner what their clients needed to see, then designed and built the site in English and Croatian.",
         "stack": "Next.js · Tailwind CSS",
         "alt": "Adria VA homepage in a browser window"
+      },
+      "ward": {
+        "name": "Ward",
+        "summary": "A free, open-source check that an Android app is ready to publish, run from inside Claude Code. It goes through every control in the OWASP mobile security standard and gives each one a verdict: a finding with its file and line, nothing found, or what needs a person or a running app to check.",
+        "part": "I designed and built it: the plugin and its MCP server, plain-code checks for the facts that have exact answers, triage in the browser with decisions saved in the repo, and a public evaluation that compares Claude Code with and without Ward.",
+        "partShort": "Designed and built the plugin, its plain-code checks and a public evaluation of Claude Code with and without Ward.",
+        "stack": "TypeScript · Node.js · MCP",
+        "alt": "A Ward report: verdicts for every check, and a failed check pointing to a file and line"
       }
     },
     "ticks": "Projects"
