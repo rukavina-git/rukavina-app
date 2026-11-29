@@ -97,7 +97,7 @@
       },
       "ward": {
         "name": "Ward",
-        "summary": "A free, open-source check that an Android app is ready to publish, run from inside Claude Code. It goes through every control in the OWASP mobile security standard and gives each one a verdict: a finding with its file and line, nothing found, or what needs a person or a running app to check.",
+        "summary": "A free, open-source pre-publish check for Android apps, run from inside Claude Code. It goes through every control in scope of the OWASP mobile security standard and gives each one a verdict: a finding with its file and line, nothing found, or what needs a person or a running app to check.",
         "part": "I designed and built it: the plugin and its MCP server, plain-code checks for the facts that have exact answers, triage in the browser with decisions saved in the repo, and a public evaluation that compares Claude Code with and without Ward.",
         "partShort": "Designed and built the plugin, its plain-code checks and a public evaluation of Claude Code with and without Ward.",
         "stack": "TypeScript · Node.js · MCP",

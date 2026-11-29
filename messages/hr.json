@@ -97,7 +97,7 @@
       },
       "ward": {
         "name": "Ward",
-        "summary": "Besplatan alat otvorenog koda koji provjerava je li Android aplikacija spremna za objavu, a pokreće se iz Claude Codea. Prolazi kroz svaku kontrolu OWASP-ova standarda za sigurnost mobilnih aplikacija i za svaku donosi zaključak: nalaz s datotekom i retkom, ništa nije pronađeno ili ono što mora provjeriti osoba ili pokrenuta aplikacija.",
+        "summary": "Besplatan alat otvorenog koda za provjeru Android aplikacija prije objave, koji se pokreće iz Claude Codea. Prolazi kroz svaku kontrolu iz opsega OWASP-ova standarda za sigurnost mobilnih aplikacija i za svaku donosi zaključak: nalaz s datotekom i retkom, ništa nije pronađeno ili ono što mora provjeriti osoba ili pokrenuta aplikacija.",
         "part": "Osmislio sam ga i izradio: dodatak i njegov MCP poslužitelj, provjere u običnom kodu za činjenice koje imaju točan odgovor, pregled nalaza u pregledniku s odlukama spremljenima u repozitoriju i javnu evaluaciju koja uspoređuje Claude Code s Wardom i bez njega.",
         "partShort": "Osmislio i izradio dodatak, njegove provjere u običnom kodu i javnu evaluaciju Claude Codea s Wardom i bez njega.",
         "stack": "TypeScript · Node.js · MCP",
