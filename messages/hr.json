@@ -52,14 +52,15 @@
   },
   "Work": {
     "title": "Projekti",
-    "myPart": "Moja uloga",
+    "myPart": "Što sam radio",
     "tags": {
       "nda": "NDA"
     },
     "links": {
       "play": "Google Play",
       "github": "Kod na GitHubu",
-      "site": "Posjetite stranicu"
+      "site": "Posjetite stranicu",
+      "npm": "npm paket"
     },
     "projects": {
       "government-platform": {
@@ -93,6 +94,14 @@
         "partShort": "Zajedno s obrtom utvrdio što njegovi klijenti trebaju vidjeti, zatim dizajnirao i izradio stranicu na engleskom i hrvatskom.",
         "stack": "Next.js · Tailwind CSS",
         "alt": "Početna stranica Adria VA u prozoru preglednika"
+      },
+      "ward": {
+        "name": "Ward",
+        "summary": "Besplatan alat otvorenog koda za provjeru Android aplikacija prije objave, koji se pokreće iz Claude Codea. Prolazi kroz svaku kontrolu iz opsega OWASP-ova standarda za sigurnost mobilnih aplikacija i za svaku donosi zaključak: nalaz s datotekom i retkom, ništa nije pronađeno ili ono što mora provjeriti osoba ili pokrenuta aplikacija.",
+        "part": "Osmislio sam ga i izradio: dodatak i njegov MCP poslužitelj, provjere u običnom kodu za činjenice koje imaju točan odgovor, pregled nalaza u pregledniku s odlukama spremljenima u repozitoriju i javnu evaluaciju koja uspoređuje Claude Code s Wardom i bez njega.",
+        "partShort": "Osmislio i izradio dodatak, njegove provjere u običnom kodu i javnu evaluaciju Claude Codea s Wardom i bez njega.",
+        "stack": "TypeScript · Node.js · MCP",
+        "alt": "Ward izvještaj: zaključak za svaku provjeru i neuspjela provjera koja upućuje na datoteku i redak"
       }
     },
     "ticks": "Projekti"
