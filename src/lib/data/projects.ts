@@ -36,7 +36,7 @@ export const projects: readonly Project[] = [
   },
   {
     id: 'ward',
-    picture: { src: '/projects/ward.png', ...landscape },
+    picture: { src: '/projects/ward.png', width: 1600, height: 1000 },
     links: [
       { label: 'site', href: 'https://ward.rukavina.app' },
       { label: 'github', href: 'https://github.com/rukavina-git/Ward' },

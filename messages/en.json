@@ -11,7 +11,8 @@
   },
   "Footer": {
     "location": "Croatia",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "recaptcha": "This site is protected by reCAPTCHA and the Google <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms> apply."
   },
   "Hero": {
     "title": "Senior software engineer for web and mobile apps and AI integration.",
@@ -111,7 +112,7 @@
     "items": {
       "development": {
         "title": "Web and mobile development",
-        "text": "Android and web apps, from the first version to store release and the updates after it. The structure and decisions are documented, and the code is thoroughly tested and built to be easy to maintain and extend."
+        "text": "Android and web apps, from the first version to store release and the updates after it. The product is thoroughly tested, and its structure and decisions are written down, so it stays easy to maintain and extend."
       },
       "ai": {
         "title": "AI integration",
@@ -164,7 +165,6 @@
       "error": "That didn't send. Please try again, or email me directly at <email></email>.",
       "sentTitle": "Thanks, your message is on its way.",
       "sentText": "I reply within 24 hours.",
-      "recaptcha": "This site is protected by reCAPTCHA and the Google <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms> apply.",
       "errors": {
         "name": {
           "required": "Please enter your name.",

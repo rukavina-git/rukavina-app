@@ -10,6 +10,7 @@ adding hr strings so it can be switched back on.
 
 - `About.*` (incl. p3)
 - `Contact.*`
-- `Meta.*`, `NotFound.*`, `Privacy.*`, `Footer.privacy`
+- `Meta.*`, `NotFound.*`, `Privacy.*`, `Footer.privacy`, `Footer.recaptcha`
 - `Consent.*`
 - `Work.myPart`, `Work.links.npm`, `Work.projects.ward.*`
+- `Services.items.development.text`
