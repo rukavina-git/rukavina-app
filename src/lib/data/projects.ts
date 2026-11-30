@@ -11,8 +11,6 @@ export type Project = {
   links: ProjectLink[]
 }
 
-const landscape = { width: 720, height: 450 }
-
 export const projects: readonly Project[] = [
   {
     id: 'government-platform',
@@ -28,7 +26,7 @@ export const projects: readonly Project[] = [
   },
   {
     id: 'gym-tracker',
-    picture: { src: '/projects/gym-tracker.png', ...landscape },
+    picture: { src: '/projects/gym-tracker.png', width: 1440, height: 900 },
     links: [
       { label: 'play', href: 'https://play.google.com/store/apps/details?id=com.rukavina.gymbuddy' },
       { label: 'github', href: 'https://github.com/rukavina-git/GymBuddy' },
