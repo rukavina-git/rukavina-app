@@ -239,31 +239,6 @@ export default function ContactForm() {
             </p>
           )}
         </div>
-
-        <p className="mt-4 max-w-[520px] text-caption text-muted">
-          {t.rich('recaptcha', {
-            privacy: (chunks) => (
-              <a
-                href="https://policies.google.com/privacy"
-                className="underline underline-offset-2 hover:text-ink"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {chunks}
-              </a>
-            ),
-            terms: (chunks) => (
-              <a
-                href="https://policies.google.com/terms"
-                className="underline underline-offset-2 hover:text-ink"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {chunks}
-              </a>
-            ),
-          })}
-        </p>
       </div>
     </form>
   )

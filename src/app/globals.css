@@ -180,7 +180,7 @@ main [id] {
   }
 }
 
-/* reCAPTCHA v3 badge hidden: Google's notice sits under the contact form's Send button. */
+/* reCAPTCHA v3 badge hidden: Google's notice sits in the footer on every page. */
 .grecaptcha-badge {
   visibility: hidden !important;
 }
