@@ -132,8 +132,7 @@ Confirmed by Karlo on 2026-11-19 unless noted.
   Ward, in that order (Ward last: Karlo knows it least deeply). Adria VA is off the site: it is not finished,
   and the for-businesses page is deferred until there is a finished project and real reviews (Karlo,
   2026-11-29). Replaces the 2026-11-20 launch set and its "AI project" slot.
-  Gym Tracker gets new screenshots after release (December). NDA projects never get photos, only
-  illustrations.
+  NDA projects never get photos, only illustrations.
 - AI project: not started. No "work in progress" slot on the site (0011); add one only once it exists.
   The hero keeps "AI integration" because this project is planned (0012). When it ships, it replaces Ward.
 - Work stays at four projects (0013). A slot needs a finished, verifiable project Karlo can defend in
