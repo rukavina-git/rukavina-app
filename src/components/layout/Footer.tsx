@@ -41,6 +41,31 @@ export default function Footer() {
           </a>
         </p>
       </div>
+      {/* reCAPTCHA v3 badge is hidden (globals.css), so Google's notice sits here, on every page. */}
+      <p className="px-page mx-auto max-w-page pb-9 -mt-4 text-caption text-muted">
+        {t.rich('recaptcha', {
+          privacy: (chunks) => (
+            <a
+              href="https://policies.google.com/privacy"
+              className="underline underline-offset-2 hover:text-ink"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {chunks}
+            </a>
+          ),
+          terms: (chunks) => (
+            <a
+              href="https://policies.google.com/terms"
+              className="underline underline-offset-2 hover:text-ink"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {chunks}
+            </a>
+          ),
+        })}
+      </p>
     </footer>
   )
 }

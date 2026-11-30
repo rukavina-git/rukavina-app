@@ -11,7 +11,8 @@
   },
   "Footer": {
     "location": "Hrvatska",
-    "privacy": "Privatnost"
+    "privacy": "Privatnost",
+    "recaptcha": "Ova stranica zaštićena je sustavom reCAPTCHA te se primjenjuju Googleova <privacy>Pravila o privatnosti</privacy> i <terms>Uvjeti pružanja usluge</terms>."
   },
   "Hero": {
     "title": "Senior software engineer za web i mobilne aplikacije te AI integraciju.",
@@ -111,7 +112,7 @@
     "items": {
       "development": {
         "title": "Razvoj web i mobilnih aplikacija",
-        "text": "Android i web aplikacije, od prve verzije do objave u trgovinama i ažuriranja nakon toga. Struktura i odluke su dokumentirane, kod je temeljito testiran i kreiran tako da održavanje i nadogradnja budu jednostavni."
+        "text": "Android i web aplikacije, od prve verzije do objave u trgovinama i ažuriranja nakon toga. Proizvod je temeljito testiran, a struktura i odluke su zapisane, pa ga je lako održavati i nadograđivati."
       },
       "ai": {
         "title": "AI integracija",
@@ -164,7 +165,6 @@
       "error": "Poruka nije poslana. Pokušajte ponovno ili mi pišite izravno na <email></email>.",
       "sentTitle": "Hvala, poruka je poslana.",
       "sentText": "Odgovaram u roku od 24 sata.",
-      "recaptcha": "Ova stranica zaštićena je sustavom reCAPTCHA te se primjenjuju Googleova <privacy>Pravila o privatnosti</privacy> i <terms>Uvjeti pružanja usluge</terms>.",
       "errors": {
         "name": {
           "required": "Upišite svoje ime.",
