@@ -68,5 +68,9 @@ check them at 16, 32 and 180px with impeccable and taste before Karlo picks.
 
 ## Decision
 
-Karlo (2026-11-30): accepted. The mark is an olive leaf (impeccable's direction), drawn as a slim
-leaf with one olive on the teal tile, plus a full-bleed apple-icon.
+Karlo (2026-11-30): accepted. The mark was first an olive leaf (impeccable's direction), drawn as a
+slim leaf with one olive on the teal tile. Karlo dropped it the same day: at 16px nobody reads it as
+an olive. Shape marks (ticks, layers, a picture frame) read as a barcode, a sound icon or a browser
+window at tab size. Karlo's final pick: "ikr", his initials in lowercase Hanken Grotesk Bold,
+outlined as paths, cream on the teal tile, plus a full-bleed apple-icon. Known trade-off: "ikr" is
+also internet slang for "I know, right"; accepted.
